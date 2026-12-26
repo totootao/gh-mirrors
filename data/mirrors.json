@@ -1,523 +1,533 @@
 {
-  "generatedAt": "2026-12-25T07:18:51+08:00",
+  "generatedAt": "2026-12-26T06:56:04+08:00",
   "ownProxy": "ghproxy.totootao.top",
   "maxConsecutiveFails": 3,
   "total": 161,
-  "usableCount": 73,
+  "usableCount": 74,
   "usable": [
-    {
-      "host": "ghfile.geekertao.top",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.052
-    },
-    {
-      "host": "github.880824.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.069
-    },
-    {
-      "host": "github.788787.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.072
-    },
     {
       "host": "tvv.tw",
       "raw": true,
       "release": true,
       "api": true,
-      "latency": 0.072
-    },
-    {
-      "host": "ghproxy.xzhouqd.com",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.076
-    },
-    {
-      "host": "gp.871201.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.077
+      "latency": 0.056
     },
     {
       "host": "gh.996986.xyz",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 0.08
-    },
-    {
-      "host": "git.820828.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.08
-    },
-    {
-      "host": "gh.shiina-rimo.cafe",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.087
-    },
-    {
-      "host": "github.boringhex.top",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.087
-    },
-    {
-      "host": "git.951959483.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.094
-    },
-    {
-      "host": "github.ihnic.com",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.099
-    },
-    {
-      "host": "ghp.keleyaa.com",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.103
-    },
-    {
-      "host": "github.mlmle.cn",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.104
-    },
-    {
-      "host": "ghproxy.imciel.com",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.112
-    },
-    {
-      "host": "hub.ddayh.com",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.116
-    },
-    {
-      "host": "gh.198962.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.123
-    },
-    {
-      "host": "proxy.baguoyuyan.com",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.126
+      "latency": 0.096
     },
     {
       "host": "gh.monlor.com",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 0.127
+      "latency": 0.099
     },
     {
-      "host": "ghproxy.totootao.top",
+      "host": "hub.ddayh.com",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 0.128
-    },
-    {
-      "host": "github.tmby.shop",
-      "raw": false,
-      "release": false,
-      "api": true,
-      "latency": 0.129
-    },
-    {
-      "host": "fastgit.cc",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.141
-    },
-    {
-      "host": "cdn.akaere.online",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.148
-    },
-    {
-      "host": "g.z321.cc.cd",
-      "raw": true,
-      "release": true,
-      "api": true,
-      "latency": 0.166
-    },
-    {
-      "host": "ghm.078465.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.168
-    },
-    {
-      "host": "ghgo.de5.net",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.187
-    },
-    {
-      "host": "jiashu.1win.eu.org",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.193
-    },
-    {
-      "host": "gh-proxy.com",
-      "raw": true,
-      "release": true,
-      "api": true,
-      "latency": 0.202
-    },
-    {
-      "host": "cdn.gh-proxy.com",
-      "raw": true,
-      "release": true,
-      "api": true,
-      "latency": 0.218
-    },
-    {
-      "host": "ggg.clwap.dpdns.org",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.235
-    },
-    {
-      "host": "pull.525301.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.236
-    },
-    {
-      "host": "github.1ms.xx.kg",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.245
+      "latency": 0.105
     },
     {
       "host": "ghproxy.icu",
       "raw": true,
       "release": true,
       "api": true,
-      "latency": 0.246
+      "latency": 0.107
     },
     {
-      "host": "pull.bhop.si",
+      "host": "ghp.keleyaa.com",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 0.246
+      "latency": 0.116
     },
     {
-      "host": "gh.noki.icu",
+      "host": "git.820828.xyz",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.116
+    },
+    {
+      "host": "github.788787.xyz",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.118
+    },
+    {
+      "host": "github.880824.xyz",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.125
+    },
+    {
+      "host": "gp.871201.xyz",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.133
+    },
+    {
+      "host": "github.boringhex.top",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.137
+    },
+    {
+      "host": "git.951959483.xyz",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.147
+    },
+    {
+      "host": "github.ihnic.com",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.148
+    },
+    {
+      "host": "ghproxy.imciel.com",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.154
+    },
+    {
+      "host": "proxy.baguoyuyan.com",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.161
+    },
+    {
+      "host": "ghproxy.totootao.top",
       "raw": true,
       "release": true,
       "api": true,
-      "latency": 0.254
+      "latency": 0.181
     },
     {
-      "host": "xsadwsd.kdns.fr",
-      "raw": true,
-      "release": true,
-      "api": true,
-      "latency": 0.259
-    },
-    {
-      "host": "gh.my-website.ccwu.cc",
+      "host": "ghproxy.xzhouqd.com",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 0.275
+      "latency": 0.184
     },
     {
-      "host": "rapidgit.jjda.de5.net",
+      "host": "mousegithubproxy.cc.cd",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 0.294
+      "latency": 0.19
+    },
+    {
+      "host": "gh.shiina-rimo.cafe",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.208
+    },
+    {
+      "host": "ghm.078465.xyz",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.209
     },
     {
       "host": "github.crdz.eu.org",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 0.296
+      "latency": 0.214
     },
     {
-      "host": "gh.idayer.com",
+      "host": "jiashu.1win.eu.org",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 0.309
+      "latency": 0.215
     },
     {
-      "host": "down.mxw.xx.kg",
+      "host": "gh-proxy.com",
       "raw": true,
       "release": true,
-      "api": false,
-      "latency": 0.313
-    },
-    {
-      "host": "gitproxy.click",
-      "raw": false,
-      "release": false,
       "api": true,
-      "latency": 0.317
+      "latency": 0.216
     },
     {
-      "host": "github.cnxiaobai.com",
+      "host": "ghgo.de5.net",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 0.32
+      "latency": 0.216
     },
     {
-      "host": "ghproxy.felicity.land",
+      "host": "gh.198962.xyz",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 0.331
-    },
-    {
-      "host": "github.ednovas.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.331
-    },
-    {
-      "host": "getgit.love8yun.eu.org",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.333
-    },
-    {
-      "host": "github-proxy.memory-echoes.cn",
-      "raw": true,
-      "release": false,
-      "api": false,
-      "latency": 0.334
-    },
-    {
-      "host": "github.tbap.top",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.335
-    },
-    {
-      "host": "github.lsdfxdk.nyc.mn",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.349
-    },
-    {
-      "host": "github.xxlab.tech",
-      "raw": true,
-      "release": false,
-      "api": false,
-      "latency": 0.362
-    },
-    {
-      "host": "gh.sixyin.com",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.379
-    },
-    {
-      "host": "git.yylx.win",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.456
-    },
-    {
-      "host": "gh.nxnow.top",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.486
-    },
-    {
-      "host": "gh.07150721.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.487
+      "latency": 0.217
     },
     {
       "host": "gg.z321.cc.cd",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 0.554
+      "latency": 0.221
     },
     {
-      "host": "mousegithubproxy.cc.cd",
+      "host": "gh.idayer.com",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.222
+    },
+    {
+      "host": "ggg.clwap.dpdns.org",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.225
+    },
+    {
+      "host": "getgit.love8yun.eu.org",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.229
+    },
+    {
+      "host": "fastgit.cc",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.23
+    },
+    {
+      "host": "github.1ms.xx.kg",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.241
+    },
+    {
+      "host": "cdn.akaere.online",
       "raw": true,
       "release": true,
       "api": true,
-      "latency": 0.562
+      "latency": 0.242
     },
     {
-      "host": "gh.acmsz.top",
+      "host": "g.z321.cc.cd",
       "raw": true,
       "release": true,
       "api": true,
-      "latency": 0.59
+      "latency": 0.25
     },
     {
-      "host": "free.cn.eu.org",
+      "host": "gh.my-website.ccwu.cc",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.267
+    },
+    {
+      "host": "gitproxy.click",
       "raw": false,
-      "release": true,
-      "api": false,
-      "latency": 0.612
+      "release": false,
+      "api": true,
+      "latency": 0.269
     },
     {
-      "host": "gh.dpik.top",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.655
-    },
-    {
-      "host": "github.chenc.dev",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.675
-    },
-    {
-      "host": "ghproxy.monkeyray.net",
+      "host": "cdn.gh-proxy.com",
       "raw": true,
       "release": true,
       "api": true,
-      "latency": 0.759
+      "latency": 0.27
     },
     {
-      "host": "ghproxy.net",
+      "host": "rapidgit.jjda.de5.net",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 0.841
-    },
-    {
-      "host": "ghproxy.053000.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 0.957
-    },
-    {
-      "host": "gh.39.al",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 1.049
-    },
-    {
-      "host": "gh.beimengvv.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 1.134
-    },
-    {
-      "host": "gh.qfmc0721.cc.cd",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 1.139
-    },
-    {
-      "host": "g.blfrp.cn",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 1.173
-    },
-    {
-      "host": "gitproxy.127731.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 1.222
-    },
-    {
-      "host": "777.z321.cc.cd",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 1.225
-    },
-    {
-      "host": "gh.jjj.gv.uy",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 1.233
-    },
-    {
-      "host": "gh.inkchills.cn",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 1.259
-    },
-    {
-      "host": "git.669966.xyz",
-      "raw": true,
-      "release": true,
-      "api": false,
-      "latency": 1.519
+      "latency": 0.275
     },
     {
       "host": "ghproxy.mirror.skybyte.me",
       "raw": true,
       "release": true,
       "api": false,
-      "latency": 1.625
+      "latency": 0.322
+    },
+    {
+      "host": "github.lsdfxdk.nyc.mn",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.34
+    },
+    {
+      "host": "pull.bhop.si",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.344
+    },
+    {
+      "host": "down.mxw.xx.kg",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.345
+    },
+    {
+      "host": "github.cnxiaobai.com",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.345
+    },
+    {
+      "host": "github.mlmle.cn",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.358
+    },
+    {
+      "host": "github.xxlab.tech",
+      "raw": true,
+      "release": false,
+      "api": false,
+      "latency": 0.383
+    },
+    {
+      "host": "gh.07150721.xyz",
+      "raw": true,
+      "release": true,
+      "api": true,
+      "latency": 0.402
+    },
+    {
+      "host": "ghproxy.felicity.land",
+      "raw": true,
+      "release": true,
+      "api": true,
+      "latency": 0.403
+    },
+    {
+      "host": "github.tmby.shop",
+      "raw": false,
+      "release": false,
+      "api": true,
+      "latency": 0.433
+    },
+    {
+      "host": "github-proxy.memory-echoes.cn",
+      "raw": true,
+      "release": false,
+      "api": false,
+      "latency": 0.485
+    },
+    {
+      "host": "pull.525301.xyz",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.494
+    },
+    {
+      "host": "xsadwsd.kdns.fr",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.509
+    },
+    {
+      "host": "gh.sixyin.com",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.514
+    },
+    {
+      "host": "gh.qfmc0721.cc.cd",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.518
+    },
+    {
+      "host": "github.chenc.dev",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.54
+    },
+    {
+      "host": "ghproxy.net",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.569
+    },
+    {
+      "host": "free.cn.eu.org",
+      "raw": false,
+      "release": true,
+      "api": false,
+      "latency": 0.576
+    },
+    {
+      "host": "git.yylx.win",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.615
+    },
+    {
+      "host": "ghfile.geekertao.top",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.652
+    },
+    {
+      "host": "gh.dpik.top",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.673
+    },
+    {
+      "host": "777.z321.cc.cd",
+      "raw": true,
+      "release": true,
+      "api": true,
+      "latency": 0.677
+    },
+    {
+      "host": "gh.acmsz.top",
+      "raw": true,
+      "release": true,
+      "api": true,
+      "latency": 0.706
+    },
+    {
+      "host": "githubproxy.gohj99.site",
+      "raw": true,
+      "release": false,
+      "api": false,
+      "latency": 0.761
+    },
+    {
+      "host": "gh.39.al",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.791
+    },
+    {
+      "host": "github.tbap.top",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.839
+    },
+    {
+      "host": "g.blfrp.cn",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.91
+    },
+    {
+      "host": "gitproxy.127731.xyz",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.932
+    },
+    {
+      "host": "ghproxy.053000.xyz",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 0.955
+    },
+    {
+      "host": "git.669966.xyz",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 1.003
+    },
+    {
+      "host": "gh.inkchills.cn",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 1.052
+    },
+    {
+      "host": "gh.beimengvv.xyz",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 1.207
+    },
+    {
+      "host": "gh.jjj.gv.uy",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 1.301
+    },
+    {
+      "host": "ghproxy.monkeyray.net",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 1.514
+    },
+    {
+      "host": "gh.nxnow.top",
+      "raw": true,
+      "release": true,
+      "api": false,
+      "latency": 12.577
+    },
+    {
+      "host": "github.ednovas.xyz",
+      "raw": false,
+      "release": false,
+      "api": false,
+      "latency": null
+    },
+    {
+      "host": "gh.noki.icu",
+      "raw": false,
+      "release": false,
+      "api": false,
+      "latency": null
     }
   ],
-  "failing": {},
+  "failing": {
+    "gh.noki.icu": 1,
+    "github.ednovas.xyz": 1
+  },
   "dead": [
     "30006000.xyz",
     "cf.ghproxy.cc",
@@ -591,7 +601,6 @@
     "github.zjzzy.cloudns.org",
     "github.zzrbk.xyz",
     "githubdog.com",
-    "githubproxy.gohj99.site",
     "gitproxy.197545.xyz",
     "gitproxy.mrhjx.cn",
     "gitproxy1.127731.xyz",
